@@ -13,7 +13,7 @@ First, you'll need to have Node.js installed on your machine to run this tool.
 npm install -g pnpm
 
 # 🧲 Clone the repository
-git clone https://github.com/yourusername/first-pass.git
+git clone https://github.com/bdelanghe/first-pass.git
 cd first-pass
 
 # 🌱 Install the dependencies with pnpm
@@ -25,15 +25,14 @@ pnpm install
 You can run the tool using the following command:
 
 ```bash
-pnpm run start
+pnpm run start path/to/job-description.json path/to/resume.json
 ```
 
 Here's what you can expect:
 
-1. 📁 You'll be prompted to provide the path to your current resume JSON file and the job description JSON file.
-2. 🎛️ The tool will then compare the two and display a mapping of how well your skills match the job requirements.
-3. ✍️ Next, you'll be guided to create a new resume JSON. You can add your skills one by one, and you'll have the option to add evidence that backs up these skills.
-4. 💾 Finally, your new evidence-based resume will be saved as `newResume.json`.
+1. 🎛️ The tool will compare the two files and display a mapping of how well your skills match the job requirements.
+2. ✍️ Next, you'll be guided to create a new resume JSON. You can add your skills one by one, and you'll have the option to add evidence that backs up these skills.
+3. 💾 Finally, your new evidence-based resume will be saved as `newResume.json`.
 
 ## 📄 JSON Formats
 
