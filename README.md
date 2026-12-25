@@ -36,7 +36,7 @@ Here's what you can expect:
 
 ## 📄 JSON Formats
 
-This tool uses the HR-JSON standard with some additions. Below are the required formats for the resume and job description JSON files.
+Below are the required formats for the resume and job description JSON files.
 
 **📚 Resume JSON format:**
 
